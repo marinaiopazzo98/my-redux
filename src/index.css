@@ -1,0 +1,10 @@
+.app{
+  .title {
+  color: blueviolet;
+  font-weight: bold;
+}
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
